@@ -1,4 +1,4 @@
-# SAF_AI: Role of AI in SAF(Sustainable Aviation Fule)
+# Role of AI in SAF: A Usecase to integrate AI with Advanced Biotechnology
 * A research topic in SAF where biotechnology and AI converge for maximum impact.
 
 ## Objective
