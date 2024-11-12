@@ -7,12 +7,12 @@
 [https://www.khanacademy.org/science/biology/water-acids-and-bases/acids-bases-and-ph/v/autoionization-water](https://www.khanacademy.org/science/biology/water-acids-and-bases/acids-bases-and-ph/v/autoionization-water)
 
 
-## Physics:
+## B. Physics:
 ### 1. Laws of thermodynamics:
 [https://www.khanacademy.org/science/biology/energy-and-enzymes/the-laws-of-thermodynamics/v/introduction-to-energy](https://www.khanacademy.org/science/biology/energy-and-enzymes/the-laws-of-thermodynamics/v/introduction-to-energy)
 
 
-## Statistics:
+## C. Statistics:
 ### 1. Basics of probability:
 [https://www.khanacademy.org/math/statistics-probability/probability-library/basic-theoretical-probability/v/basic-probability](https://www.khanacademy.org/math/statistics-probability/probability-library/basic-theoretical-probability/v/basic-probability)
 
@@ -20,12 +20,12 @@
 [https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/mean-median-basics/v/statistics-intro-mean-median-and-mode](https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/mean-median-basics/v/statistics-intro-mean-median-and-mode)
 
 
-## Math:
+## D. Math:
 ### 1. Basic algebra and graphing:
 [https://www.khanacademy.org/math/algebra-basics/basic-alg-foundations](https://www.khanacademy.org/math/algebra-basics/basic-alg-foundations)
 
 
-## Biology:
+## E. Biology:
 [https://www.khanacademy.org/science/biology](https://www.khanacademy.org/science/biology)
 
 
