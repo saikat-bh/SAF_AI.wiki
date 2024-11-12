@@ -1,4 +1,4 @@
-# **AI-Biotechnology Integration:**
+# AI-Biotechnology Integration:
 A) Strain Development and Optimization:
 > - Machine Learning Applications:
 >   * Genome Analysis:
